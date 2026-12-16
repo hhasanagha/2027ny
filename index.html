@@ -49,7 +49,15 @@ td,th{padding:5px 9px;border-bottom:2px dashed #b9c6e0}
 .btn.big{transition:transform .1s}
 @media(prefers-reduced-motion:reduce){.bg i,.st:before{animation:none}}
 
-body{background:linear-gradient(#17315c 0,#2f6bb5 38%,#9fcdf1 66%,#fff 66%) fixed}
+body{
+  background:linear-gradient(
+    180deg,
+    #17315c 0%,
+    #2f6bb5 38%,
+    #9fcdf1 100%
+  ) fixed;
+  background-color:#9fcdf1;
+}
 .bg i:nth-child(n){animation:tw 3s ease-in-out infinite alternate;font-size:34px;opacity:1}.bg i:nth-child(1){left:8%;top:5%}.bg i:nth-child(2){left:78%;top:4%}.bg i:nth-child(3){left:55%;top:13%}
 @keyframes tw{from{opacity:.4;transform:scale(.85)}to{opacity:1;transform:scale(1.1)}}
 .lights{position:fixed;top:0;left:0;right:0;height:16px;z-index:5;pointer-events:none;background:radial-gradient(circle at 9px 9px,#ff5d8f 0 4px,transparent 5px),radial-gradient(circle at 27px 9px,#ffd23f 0 4px,transparent 5px),radial-gradient(circle at 45px 9px,#51cf66 0 4px,transparent 5px),radial-gradient(circle at 63px 9px,#4dabf7 0 4px,transparent 5px);background-size:72px 16px;animation:bl 1.2s steps(2) infinite}
