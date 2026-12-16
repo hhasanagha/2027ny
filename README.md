@@ -1,5 +1,4 @@
-# Fazilin ad günü 🎂
-
+# Fazilin gündəliyi
 1. `photos` qovluğuna şəkilləri qoy: `1.jpg … 5.jpg` (üzü aydın olan, kvadrata yaxın şəkillər yaxşıdır; arxa fonu silinmiş stiker şəkillər üçün `.png` istifadə etsən `config.js`-də adı dəyiş).
 2. GitHub-da yeni repo aç (məs. `fazil-ad-gunu`), bütün faylları yüklə.
 3. Settings → Pages → Branch: `main` / root → Save.
